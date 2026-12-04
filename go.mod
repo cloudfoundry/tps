@@ -5,12 +5,12 @@ go 1.27.3
 require (
 	code.cloudfoundry.org/bbs v1.35.0
 	code.cloudfoundry.org/bbs/models v1.30.0
-	code.cloudfoundry.org/clock v1.97.0
+	code.cloudfoundry.org/clock v1.98.0
 	code.cloudfoundry.org/debugserver v0.126.0
 	code.cloudfoundry.org/diego-logging-client v0.136.0
 	code.cloudfoundry.org/lager/v3 v3.97.0
 	code.cloudfoundry.org/localip v0.99.0
-	code.cloudfoundry.org/locket v1.22.0
+	code.cloudfoundry.org/locket v1.24.0
 	code.cloudfoundry.org/runtimeschema v0.0.0-20240514235758-31be7684c5bf
 	code.cloudfoundry.org/workpool v0.0.0-20250911194158-1489753f182e
 	github.com/cloudfoundry/dropsonde v1.1.0
@@ -24,7 +24,7 @@ require (
 	code.cloudfoundry.org/bbs/encryption v1.28.0 // indirect
 	code.cloudfoundry.org/bbs/format v1.20.0 // indirect
 	code.cloudfoundry.org/cfhttp/v2 v2.103.0 // indirect
-	code.cloudfoundry.org/durationjson v0.98.0 // indirect
+	code.cloudfoundry.org/durationjson v0.100.0 // indirect
 	code.cloudfoundry.org/go-diodes v0.0.0-20261109092731-97a033397c51 // indirect
 	code.cloudfoundry.org/go-loggregator/v9 v9.2.1 // indirect
 	code.cloudfoundry.org/tlsconfig v0.74.0 // indirect
