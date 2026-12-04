@@ -7,7 +7,7 @@ require (
 	code.cloudfoundry.org/bbs/models v1.30.0
 	code.cloudfoundry.org/clock v1.97.0
 	code.cloudfoundry.org/debugserver v0.126.0
-	code.cloudfoundry.org/diego-logging-client v0.134.0
+	code.cloudfoundry.org/diego-logging-client v0.136.0
 	code.cloudfoundry.org/lager/v3 v3.97.0
 	code.cloudfoundry.org/localip v0.99.0
 	code.cloudfoundry.org/locket v1.22.0
@@ -27,7 +27,7 @@ require (
 	code.cloudfoundry.org/durationjson v0.98.0 // indirect
 	code.cloudfoundry.org/go-diodes v0.0.0-20261109092731-97a033397c51 // indirect
 	code.cloudfoundry.org/go-loggregator/v9 v9.2.1 // indirect
-	code.cloudfoundry.org/tlsconfig v0.72.0 // indirect
+	code.cloudfoundry.org/tlsconfig v0.74.0 // indirect
 	filippo.io/edwards25519 v1.2.0 // indirect
 	github.com/Masterminds/semver/v3 v3.5.0 // indirect
 	github.com/bmizerany/pat v0.0.0-20210406213842-e4b6760bdd6f // indirect
@@ -45,7 +45,7 @@ require (
 	github.com/square/certstrap v1.4.1 // indirect
 	github.com/tedsuo/rata v1.0.0 // indirect
 	github.com/vito/go-sse v1.1.3 // indirect
-	go.step.sm/crypto v0.92.0 // indirect
+	go.step.sm/crypto v0.92.1 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
 	golang.org/x/crypto v0.59.0 // indirect
 	golang.org/x/mod v0.43.0 // indirect
@@ -54,7 +54,7 @@ require (
 	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
 	golang.org/x/tools v0.53.0 // indirect
-	google.golang.org/genproto/googleapis/rpc v0.0.0-20261116203732-fd2c7689a808 // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20261130183617-828f6ef09496 // indirect
 	google.golang.org/grpc v1.85.0 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 	gopkg.in/tomb.v1 v1.0.0-20141024135613-dd632973f1e7 // indirect
