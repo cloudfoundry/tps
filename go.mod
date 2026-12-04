@@ -8,7 +8,7 @@ require (
 	code.cloudfoundry.org/clock v1.97.0
 	code.cloudfoundry.org/debugserver v0.124.0
 	code.cloudfoundry.org/diego-logging-client v0.134.0
-	code.cloudfoundry.org/lager/v3 v3.96.0
+	code.cloudfoundry.org/lager/v3 v3.97.0
 	code.cloudfoundry.org/localip v0.99.0
 	code.cloudfoundry.org/locket v1.22.0
 	code.cloudfoundry.org/runtimeschema v0.0.0-20240514235758-31be7684c5bf
