@@ -10,8 +10,8 @@ code.cloudfoundry.org/cfhttp/v2 v2.103.0 h1:wiY6HFwvLcXhy6+lHo8Wmd+wsTzqgr7Ycps7
 code.cloudfoundry.org/cfhttp/v2 v2.103.0/go.mod h1:NI/Gvf73fXF/cwy3fPrkJgbn73i+zdkVpyEl95yuzbM=
 code.cloudfoundry.org/clock v1.97.0 h1:FMtBWqP44oHGXXtMaiPTDJGECNi98o1bDQ4X4WyPeKc=
 code.cloudfoundry.org/clock v1.97.0/go.mod h1:0KMh5lpyxAOR9da6L9KNamPUVyi7oAKaQiVUrWMLM1M=
-code.cloudfoundry.org/debugserver v0.124.0 h1:GG1yfETjHo4cAX3/nFyG/HnO8yYjcKgwXJ8++Hpfb7Q=
-code.cloudfoundry.org/debugserver v0.124.0/go.mod h1:o4lL898CDl+sKhAui6BuhtECETL4lyJ3EaCTQE6kNUs=
+code.cloudfoundry.org/debugserver v0.126.0 h1:/qzYG+I5+4H4a36EkO4tHQ/B/ouHNYKrwSLFBF5fFsg=
+code.cloudfoundry.org/debugserver v0.126.0/go.mod h1:A+OWXMYaouNf3YAdp2XPS+khBqDkDaWVFsytyPe4Z3k=
 code.cloudfoundry.org/diego-logging-client v0.134.0 h1:Pq8WxkRnJY/fOIlkaJRc4fEVpMHq+dK9dKxa6t+MBO8=
 code.cloudfoundry.org/diego-logging-client v0.134.0/go.mod h1:KUJDMud5Z7AK2sm8kJOCcYSopjjfSv+OTRJjM2BdapI=
 code.cloudfoundry.org/durationjson v0.98.0 h1:wbnYMDRR5dNDSPylPPpGPiC4DESmX+Rgc/snoZlNmhI=
@@ -20,8 +20,8 @@ code.cloudfoundry.org/go-diodes v0.0.0-20261109092731-97a033397c51 h1:JfVFmefALW
 code.cloudfoundry.org/go-diodes v0.0.0-20261109092731-97a033397c51/go.mod h1:ER/twtJ+rSjkyCDAA6m+UQzD1oUSAKIYWC6BkbxfgA0=
 code.cloudfoundry.org/go-loggregator/v9 v9.2.1 h1:S6Lgg5UJbhh2bt2TGQxs6R00CF8PrUA3GFPYDxy56Fk=
 code.cloudfoundry.org/go-loggregator/v9 v9.2.1/go.mod h1:FTFFruqGeOhVCDFvyLgl8EV8YW63NNwRzLhxJcporu8=
-code.cloudfoundry.org/lager/v3 v3.96.0 h1:DdtF0GmQGtQFo3MsQ4TVKzXek3lxExLIx6RLJVEhvDQ=
-code.cloudfoundry.org/lager/v3 v3.96.0/go.mod h1:9EbkTFyH//ebfoq9naFQ3mAWoICgsQMjpgMwjxVV3ik=
+code.cloudfoundry.org/lager/v3 v3.97.0 h1:rbENHk56U4MpTkWJ7bmm0il9iu7ugLYItCP0aa+nKvg=
+code.cloudfoundry.org/lager/v3 v3.97.0/go.mod h1:jBRgS/HFbvVbw6LE/0ERvaTK2h2zss/M/nT0Qut0Q2o=
 code.cloudfoundry.org/localip v0.99.0 h1:EtPA86lCLEhPTx4e9C1YhF7S0WX6W8tAHlty8hNVqJk=
 code.cloudfoundry.org/localip v0.99.0/go.mod h1:04LNvr+ZWt3uElbpJHZaXexmKybMM++wdw3P4QM5c0k=
 code.cloudfoundry.org/locket v1.22.0 h1:GIZmMZpKadAia41f83th+a7dKDnk77MRckfaSA7bGiI=
