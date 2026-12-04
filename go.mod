@@ -6,7 +6,7 @@ require (
 	code.cloudfoundry.org/bbs v1.35.0
 	code.cloudfoundry.org/bbs/models v1.30.0
 	code.cloudfoundry.org/clock v1.97.0
-	code.cloudfoundry.org/debugserver v0.124.0
+	code.cloudfoundry.org/debugserver v0.126.0
 	code.cloudfoundry.org/diego-logging-client v0.134.0
 	code.cloudfoundry.org/lager/v3 v3.97.0
 	code.cloudfoundry.org/localip v0.99.0
