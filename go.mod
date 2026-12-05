@@ -4,7 +4,7 @@ go 1.27.3
 
 require (
 	code.cloudfoundry.org/bbs v1.39.0
-	code.cloudfoundry.org/bbs/models v1.33.0
+	code.cloudfoundry.org/bbs/models v1.34.0
 	code.cloudfoundry.org/clock v1.98.0
 	code.cloudfoundry.org/debugserver v0.126.0
 	code.cloudfoundry.org/diego-logging-client v0.136.0
