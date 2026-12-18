@@ -4,7 +4,7 @@ go 1.27.3
 
 require (
 	code.cloudfoundry.org/bbs v1.39.0
-	code.cloudfoundry.org/bbs/models v1.34.0
+	code.cloudfoundry.org/bbs/models v1.39.0
 	code.cloudfoundry.org/clock v1.100.0
 	code.cloudfoundry.org/debugserver v0.127.0
 	code.cloudfoundry.org/diego-logging-client v0.138.0
@@ -21,8 +21,8 @@ require (
 )
 
 require (
-	code.cloudfoundry.org/bbs/encryption v1.31.0 // indirect
-	code.cloudfoundry.org/bbs/format v1.22.0 // indirect
+	code.cloudfoundry.org/bbs/encryption v1.37.0 // indirect
+	code.cloudfoundry.org/bbs/format v1.25.0 // indirect
 	code.cloudfoundry.org/cfhttp/v2 v2.105.0 // indirect
 	code.cloudfoundry.org/durationjson v0.100.0 // indirect
 	code.cloudfoundry.org/go-diodes v0.0.0-20261207085124-32242e10e42b // indirect
