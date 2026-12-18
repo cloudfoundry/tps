@@ -7,7 +7,7 @@ require (
 	code.cloudfoundry.org/bbs/models v1.34.0
 	code.cloudfoundry.org/clock v1.100.0
 	code.cloudfoundry.org/debugserver v0.127.0
-	code.cloudfoundry.org/diego-logging-client v0.136.0
+	code.cloudfoundry.org/diego-logging-client v0.138.0
 	code.cloudfoundry.org/lager/v3 v3.99.0
 	code.cloudfoundry.org/localip v0.99.0
 	code.cloudfoundry.org/locket v1.24.0
@@ -25,9 +25,9 @@ require (
 	code.cloudfoundry.org/bbs/format v1.22.0 // indirect
 	code.cloudfoundry.org/cfhttp/v2 v2.105.0 // indirect
 	code.cloudfoundry.org/durationjson v0.100.0 // indirect
-	code.cloudfoundry.org/go-diodes v0.0.0-20261109092731-97a033397c51 // indirect
+	code.cloudfoundry.org/go-diodes v0.0.0-20261207085124-32242e10e42b // indirect
 	code.cloudfoundry.org/go-loggregator/v9 v9.2.1 // indirect
-	code.cloudfoundry.org/tlsconfig v0.74.0 // indirect
+	code.cloudfoundry.org/tlsconfig v0.75.0 // indirect
 	filippo.io/edwards25519 v1.2.0 // indirect
 	github.com/Masterminds/semver/v3 v3.5.0 // indirect
 	github.com/bmizerany/pat v0.0.0-20210406213842-e4b6760bdd6f // indirect
@@ -54,8 +54,8 @@ require (
 	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/text v0.45.0 // indirect
 	golang.org/x/tools v0.54.0 // indirect
-	google.golang.org/genproto/googleapis/rpc v0.0.0-20261130183617-828f6ef09496 // indirect
-	google.golang.org/grpc v1.85.0 // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20261214173527-5f09e1c32006 // indirect
+	google.golang.org/grpc v1.86.0 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 	gopkg.in/tomb.v1 v1.0.0-20141024135613-dd632973f1e7 // indirect
 )
