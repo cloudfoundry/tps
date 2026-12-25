@@ -10,13 +10,13 @@ require (
 	code.cloudfoundry.org/diego-logging-client v0.138.0
 	code.cloudfoundry.org/lager/v3 v3.99.0
 	code.cloudfoundry.org/localip v0.101.0
-	code.cloudfoundry.org/locket v1.26.0
+	code.cloudfoundry.org/locket v1.27.0
 	code.cloudfoundry.org/runtimeschema v0.0.0-20240514235758-31be7684c5bf
 	code.cloudfoundry.org/workpool v0.0.0-20250911194158-1489753f182e
 	github.com/cloudfoundry/dropsonde v1.1.0
 	github.com/lib/pq v1.12.3
-	github.com/onsi/ginkgo/v2 v2.37.0
-	github.com/onsi/gomega v1.45.0
+	github.com/onsi/ginkgo/v2 v2.40.0
+	github.com/onsi/gomega v1.47.2
 	github.com/tedsuo/ifrit v0.0.0-20260908181113-dd353a7daa27
 )
 
@@ -24,10 +24,10 @@ require (
 	code.cloudfoundry.org/bbs/encryption v1.37.0 // indirect
 	code.cloudfoundry.org/bbs/format v1.25.0 // indirect
 	code.cloudfoundry.org/cfhttp/v2 v2.106.0 // indirect
-	code.cloudfoundry.org/durationjson v0.101.0 // indirect
-	code.cloudfoundry.org/go-diodes v0.0.0-20261207085124-32242e10e42b // indirect
+	code.cloudfoundry.org/durationjson v0.102.0 // indirect
+	code.cloudfoundry.org/go-diodes v0.0.0-20261221082353-1e414c78ddba // indirect
 	code.cloudfoundry.org/go-loggregator/v9 v9.2.1 // indirect
-	code.cloudfoundry.org/tlsconfig v0.75.0 // indirect
+	code.cloudfoundry.org/tlsconfig v0.76.0 // indirect
 	filippo.io/edwards25519 v1.2.0 // indirect
 	github.com/Masterminds/semver/v3 v3.5.0 // indirect
 	github.com/bmizerany/pat v0.0.0-20210406213842-e4b6760bdd6f // indirect
@@ -46,16 +46,16 @@ require (
 	github.com/square/certstrap v1.4.1 // indirect
 	github.com/tedsuo/rata v1.0.0 // indirect
 	github.com/vito/go-sse v1.1.3 // indirect
-	go.step.sm/crypto v0.96.0 // indirect
+	go.step.sm/crypto v0.96.1 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
-	golang.org/x/crypto v0.61.0 // indirect
+	golang.org/x/crypto v0.62.0 // indirect
 	golang.org/x/mod v0.44.0 // indirect
 	golang.org/x/net v0.65.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/text v0.45.0 // indirect
 	golang.org/x/tools v0.54.0 // indirect
-	google.golang.org/genproto/googleapis/rpc v0.0.0-20261214173527-5f09e1c32006 // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20261221170044-6871568f69e5 // indirect
 	google.golang.org/grpc v1.86.0 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 	gopkg.in/tomb.v1 v1.0.0-20141024135613-dd632973f1e7 // indirect
