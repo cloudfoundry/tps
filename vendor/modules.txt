@@ -1,4 +1,4 @@
-# code.cloudfoundry.org/bbs v1.44.0
+# code.cloudfoundry.org/bbs v1.45.0
 ## explicit; go 1.27.3
 code.cloudfoundry.org/bbs
 code.cloudfoundry.org/bbs/events
@@ -15,8 +15,8 @@ code.cloudfoundry.org/bbs/format
 ## explicit; go 1.26.7
 code.cloudfoundry.org/bbs/models
 code.cloudfoundry.org/bbs/models/test/model_helpers
-# code.cloudfoundry.org/cfhttp/v2 v2.106.0
-## explicit; go 1.26.0
+# code.cloudfoundry.org/cfhttp/v2 v2.107.0
+## explicit; go 1.26.7
 code.cloudfoundry.org/cfhttp/v2
 # code.cloudfoundry.org/clock v1.100.0
 ## explicit; go 1.26.7
