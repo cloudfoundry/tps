@@ -10,8 +10,8 @@ code.cloudfoundry.org/cfhttp/v2 v2.107.0 h1:giJrMc8Mca7ziG3fdJqWC/AUAcCzwGaMQRJR
 code.cloudfoundry.org/cfhttp/v2 v2.107.0/go.mod h1:0aEsta7iYlcHhwZ2WirJ4lgX30onzCXAhjAiTEuZxGE=
 code.cloudfoundry.org/clock v1.101.0 h1:x3Z2Yk4WOtVDypHusZzx8Xa8p5eQTYaZoQDp7AT82do=
 code.cloudfoundry.org/clock v1.101.0/go.mod h1:0p9zSEwN9Z37UllUsVtHlOFiVaOzOD2IEp8R5sGcUs0=
-code.cloudfoundry.org/debugserver v0.128.0 h1:z+Mq13/7QEPeUlQJI/cxjV0/h9ZoJ4pwap3N2GEO8DY=
-code.cloudfoundry.org/debugserver v0.128.0/go.mod h1:olKCr3uc9iQoA0k+DlCGxVanjOAT5YoeSTLCxnp/3RQ=
+code.cloudfoundry.org/debugserver v0.129.0 h1:sXGKx9TQI/P0MXqVUUectCIzPqdDt4B+zBCOs8WsX/c=
+code.cloudfoundry.org/debugserver v0.129.0/go.mod h1:djQLSRA7hWYlL73IoeILEjk3fcSM2ceK4o2qLWeUQuQ=
 code.cloudfoundry.org/diego-logging-client v0.139.0 h1:KRmirpWKl4vEp84b4RxmRrOegaXnGyLhbA+8ctlT7RQ=
 code.cloudfoundry.org/diego-logging-client v0.139.0/go.mod h1:cm0t66CV0QkXZpDgDvkGJonBD1DL49aVcePOE3ubYgU=
 code.cloudfoundry.org/durationjson v0.102.0 h1:RUxNdEQoKbCdhICXLdYB1E8qIpL7ivMDZEo1UEKt3fY=
