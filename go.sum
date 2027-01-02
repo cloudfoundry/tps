@@ -12,8 +12,8 @@ code.cloudfoundry.org/clock v1.101.0 h1:x3Z2Yk4WOtVDypHusZzx8Xa8p5eQTYaZoQDp7AT8
 code.cloudfoundry.org/clock v1.101.0/go.mod h1:0p9zSEwN9Z37UllUsVtHlOFiVaOzOD2IEp8R5sGcUs0=
 code.cloudfoundry.org/debugserver v0.129.0 h1:sXGKx9TQI/P0MXqVUUectCIzPqdDt4B+zBCOs8WsX/c=
 code.cloudfoundry.org/debugserver v0.129.0/go.mod h1:djQLSRA7hWYlL73IoeILEjk3fcSM2ceK4o2qLWeUQuQ=
-code.cloudfoundry.org/diego-logging-client v0.139.0 h1:KRmirpWKl4vEp84b4RxmRrOegaXnGyLhbA+8ctlT7RQ=
-code.cloudfoundry.org/diego-logging-client v0.139.0/go.mod h1:cm0t66CV0QkXZpDgDvkGJonBD1DL49aVcePOE3ubYgU=
+code.cloudfoundry.org/diego-logging-client v0.140.0 h1:+9Pu73a3GEhDbDPOz5myzmTqeQU0gRpVUY6eG2Snv+0=
+code.cloudfoundry.org/diego-logging-client v0.140.0/go.mod h1:1DUvwgEqohCl02jRgXKUnQztEPxqGoW+S3dwAkEI4+0=
 code.cloudfoundry.org/durationjson v0.102.0 h1:RUxNdEQoKbCdhICXLdYB1E8qIpL7ivMDZEo1UEKt3fY=
 code.cloudfoundry.org/durationjson v0.102.0/go.mod h1:XNuhxR4xIhHTw7EAo/j69k3g+krP6GNMtFIKODbdlSA=
 code.cloudfoundry.org/go-diodes v0.0.0-20261221082353-1e414c78ddba h1:LL2fy/pYeQTSXte3ZO8hncegiqO5gBKDTMqqH4Re47I=
@@ -28,8 +28,8 @@ code.cloudfoundry.org/locket v1.27.0 h1:mFAG9YIkcea1EeGlkxR6xOj1ZCrVex6JPkjqer05
 code.cloudfoundry.org/locket v1.27.0/go.mod h1:JqQkAYMqaF9f1QwrqisLGntHLTKDEy2gmg61dgoBAuA=
 code.cloudfoundry.org/runtimeschema v0.0.0-20240514235758-31be7684c5bf h1:sTpfHaU+tgDeRO/fRnyr91gvf1FaJk3ZNiJHiHq4nko=
 code.cloudfoundry.org/runtimeschema v0.0.0-20240514235758-31be7684c5bf/go.mod h1:Cbw66uMLAXkeK8ZpcTUIJ9nhXNxaN742q1xS/ONrWiQ=
-code.cloudfoundry.org/tlsconfig v0.76.0 h1:mrn+7iXexKB/SL68TP+HR33gMbLZjWr83JE1RvrOyuA=
-code.cloudfoundry.org/tlsconfig v0.76.0/go.mod h1:gcALI132lxzqfqM68duUz2nOQQenL2kD6K9YJICYcuY=
+code.cloudfoundry.org/tlsconfig v0.77.0 h1:a+KCbRwWpuFn/4q8G5t9O2vMUEl1k9UgpeJ8BCe9wuI=
+code.cloudfoundry.org/tlsconfig v0.77.0/go.mod h1:tps2Zj+6Sk5r5CNjb73n6D4D7ElHBPetV4swGHd89FM=
 code.cloudfoundry.org/workpool v0.0.0-20250911194158-1489753f182e h1:NsULHptleEmqtoC8j6A8J636L9APnGn8YC0c7vocLww=
 code.cloudfoundry.org/workpool v0.0.0-20250911194158-1489753f182e/go.mod h1:O9HdfntfyDvYRH9nh03XdpnGMbjyZVi8nb2Kh+6hDho=
 filippo.io/edwards25519 v1.2.0 h1:crnVqOiS4jqYleHd9vaKZ+HKtHfllngJIiOpNpoJsjo=

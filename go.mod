@@ -7,7 +7,7 @@ require (
 	code.cloudfoundry.org/bbs/models v1.40.0
 	code.cloudfoundry.org/clock v1.101.0
 	code.cloudfoundry.org/debugserver v0.129.0
-	code.cloudfoundry.org/diego-logging-client v0.139.0
+	code.cloudfoundry.org/diego-logging-client v0.140.0
 	code.cloudfoundry.org/lager/v3 v3.101.0
 	code.cloudfoundry.org/localip v0.102.0
 	code.cloudfoundry.org/locket v1.27.0
@@ -27,7 +27,7 @@ require (
 	code.cloudfoundry.org/durationjson v0.102.0 // indirect
 	code.cloudfoundry.org/go-diodes v0.0.0-20261221082353-1e414c78ddba // indirect
 	code.cloudfoundry.org/go-loggregator/v9 v9.2.1 // indirect
-	code.cloudfoundry.org/tlsconfig v0.76.0 // indirect
+	code.cloudfoundry.org/tlsconfig v0.77.0 // indirect
 	filippo.io/edwards25519 v1.2.0 // indirect
 	github.com/Masterminds/semver/v3 v3.5.0 // indirect
 	github.com/bmizerany/pat v0.0.0-20210406213842-e4b6760bdd6f // indirect
