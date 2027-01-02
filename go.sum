@@ -22,8 +22,8 @@ code.cloudfoundry.org/go-loggregator/v9 v9.2.1 h1:S6Lgg5UJbhh2bt2TGQxs6R00CF8PrU
 code.cloudfoundry.org/go-loggregator/v9 v9.2.1/go.mod h1:FTFFruqGeOhVCDFvyLgl8EV8YW63NNwRzLhxJcporu8=
 code.cloudfoundry.org/lager/v3 v3.101.0 h1:V3i0nBD2qyos8EZ/qPvcknlymMBICQiTn5Vwll/XMas=
 code.cloudfoundry.org/lager/v3 v3.101.0/go.mod h1:i8bhFbv2iYGNdC5iGdxq6kJ+fogwMkbAol7FtUlEQHw=
-code.cloudfoundry.org/localip v0.102.0 h1:vFA/5DGzCXOu0CG1u9h4JT/7VVWixZ4XCY0WuJPelq4=
-code.cloudfoundry.org/localip v0.102.0/go.mod h1:vkN5DUNG4C5MFFzeF6attRKWXmPHzZ8lzXhLIxOlaOo=
+code.cloudfoundry.org/localip v0.103.0 h1:8TxbqoUNEYjzwB4LN8ptLGo/N17SlhoC7RqPmkWKWnk=
+code.cloudfoundry.org/localip v0.103.0/go.mod h1:o+xfs/7R4oM+nwXpjxwyCdu8hwVIZio27Wj5NeYclu8=
 code.cloudfoundry.org/locket v1.27.0 h1:mFAG9YIkcea1EeGlkxR6xOj1ZCrVex6JPkjqer05FHI=
 code.cloudfoundry.org/locket v1.27.0/go.mod h1:JqQkAYMqaF9f1QwrqisLGntHLTKDEy2gmg61dgoBAuA=
 code.cloudfoundry.org/runtimeschema v0.0.0-20240514235758-31be7684c5bf h1:sTpfHaU+tgDeRO/fRnyr91gvf1FaJk3ZNiJHiHq4nko=
